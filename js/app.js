@@ -353,7 +353,7 @@ function closeSheet() {
 /* ---------- Reveal + sticky ---------- */
 function setupReveal() {
   const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
-  $$('.sec-head, .spec, .prow, .inc-item, .sec-grid > div, .step, .contact h2, .svc, .rv').forEach((el) => { el.classList.add('rv'); io.observe(el); });
+  $$('.sec-head, .spec, .prow, .inc-item, .sec-grid > div, .step, .contact h2, .svc, .rev, .rv').forEach((el) => { el.classList.add('rv'); io.observe(el); });
 }
 function setupSticky() {
   const hideOn = ['#build', '#contact'].map((s) => $(s));

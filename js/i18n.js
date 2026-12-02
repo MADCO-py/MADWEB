@@ -15,6 +15,11 @@ const I18N = {
     'spec.live': 'Projects live', 'spec.custom': 'Custom, no templates', 'spec.mo': 'mo', 'spec.maint': 'Maintenance included', 'spec.server': 'Server per month',
 
     'work.eyebrow': 'Delivered work', 'work.title': 'Real projects. Real clients.',
+    'rev.eyebrow': 'What clients say', 'rev.title': 'In their words.',
+    'rev.skeepers.q': '“We loved how creative and personalized the site is, and how we receive and collect our fans’ data.”', 'rev.skeepers.who': 'Band manager',
+    'rev.astra.q': '“Any change I ask for on the website gets done quickly and easily. I love the creativity he brings to solving problems.”', 'rev.astra.who': 'Client',
+    'rev.fleet.q': '“It’s easy to scan the code and get into the system, and logging in feels secure.”', 'rev.fleet.who': 'Drivers',
+    'rev.sunset.q': '“We loved the personalization, and how easy it was to get the details of everyone joining the event.”', 'rev.sunset.who': 'Client',
 
     'pricing.eyebrow': 'Pricing', 'pricing.title': 'Clear prices. In dollars.',
     'pricing.sub': 'Base prices for what we have already built. No surprises, no fine print.',
@@ -133,6 +138,11 @@ const I18N = {
     'spec.live': 'Proyectos en línea', 'spec.custom': 'A la medida, sin plantillas', 'spec.mo': 'meses', 'spec.maint': 'De mantenimiento incluido', 'spec.server': 'Servidor al mes',
 
     'work.eyebrow': 'Proyectos entregados', 'work.title': 'Proyectos reales. Clientes reales.',
+    'rev.eyebrow': 'Lo que dicen los clientes', 'rev.title': 'En sus propias palabras.',
+    'rev.skeepers.q': '“Nos encantó la creatividad y la personalización de la página, al igual que la entrega y recolección de los datos de los fans.”', 'rev.skeepers.who': 'Manager de la banda',
+    'rev.astra.q': '“Cualquier cambio que pido en la página web lo atiende con facilidad y rapidez. Me gusta la creatividad con la que resuelve los problemas.”', 'rev.astra.who': 'Cliente',
+    'rev.fleet.q': '“Es fácil escanear y entrar a la web, y se siente segura a la hora de ingresar.”', 'rev.fleet.who': 'Pilotos',
+    'rev.sunset.q': '“Nos gustó la personalización y lo fácil que fue obtener los datos de quienes iban a participar en el evento.”', 'rev.sunset.who': 'Cliente',
 
     'pricing.eyebrow': 'Precios', 'pricing.title': 'Precios claros. En dólares.',
     'pricing.sub': 'Precios base de lo que ya construimos. Sin sorpresas, sin letra pequeña.',
@@ -248,6 +258,11 @@ const I18N = {
     'spec.live': '公開中のプロジェクト', 'spec.custom': 'テンプレートなしの完全オーダーメイド', 'spec.mo': 'ヶ月', 'spec.maint': '保守サポート込み', 'spec.server': 'サーバー月額',
 
     'work.eyebrow': '納品実績', 'work.title': '本物のプロジェクト。本物のクライアント。',
+    'rev.eyebrow': 'お客様の声', 'rev.title': 'お客様の言葉で。',
+    'rev.skeepers.q': '「サイトの創造性とカスタマイズ、そしてファンのデータの収集と受け取りがとても気に入りました。」', 'rev.skeepers.who': 'バンドマネージャー',
+    'rev.astra.q': '「サイトの修正をお願いすると、すぐに簡単に対応してくれます。問題を解決するときの創造性も気に入っています。」', 'rev.astra.who': 'クライアント',
+    'rev.fleet.q': '「コードを読み取ってすぐにシステムに入れて、ログインも安心です。」', 'rev.fleet.who': 'ドライバー',
+    'rev.sunset.q': '「カスタマイズと、イベント参加者の情報を簡単に集められる点が気に入りました。」', 'rev.sunset.who': 'クライアント',
 
     'pricing.eyebrow': '料金', 'pricing.title': 'わかりやすい料金。米ドル表示。',
     'pricing.sub': '実際に制作したプロジェクトの基本料金です。追加料金や細かい条件はありません。',
